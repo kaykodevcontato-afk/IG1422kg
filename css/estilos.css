@@ -2355,7 +2355,7 @@ body {
     font-size: 0.9rem;
 }
 
-/* Créditos discretos dos desenvolvedores */
+/* Créditos dos desenvolvedores */
 .rodape .dev {
     margin-top: 8px;
     font-size: 0.72rem;
@@ -2364,7 +2364,31 @@ body {
     font-weight: 400;
 }
 
-.rodape .dev a {
+.dev-toggle {
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    padding: 4px 8px;
+    transition: color 0.25s ease;
+}
+
+.dev-toggle:hover {
+    color: var(--dourado-claro);
+}
+
+/* Lista inicialmente oculta */
+.dev-lista {
+    display: none;
+    margin-top: 8px;
+}
+
+.dev-lista.ativo {
+    display: block;
+}
+
+.dev-lista a {
     color: inherit;
     text-decoration: none;
     font-weight: 400;
@@ -2372,7 +2396,7 @@ body {
     transition: color 0.25s ease;
 }
 
-.rodape .dev a:hover {
+.dev-lista a:hover {
     color: var(--dourado-claro);
 }
 /* ============== AVISOS & EVENTOS ============== */
