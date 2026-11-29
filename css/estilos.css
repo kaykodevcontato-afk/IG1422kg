@@ -3619,7 +3619,20 @@ body.debug #btn-teste-sino {
     .relogio-flutuante .relogio-data { font-size: .56rem; }
     .relogio-flutuante .relogio-semana { font-size: .53rem; }
 }
-.relogio-ocultar,
+.relogio-ocultar {
+    display: none;
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    margin: 4px auto 0;
+    font-size: 17px;
+    line-height: 1;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+}
 .relogio-mostrar {
     font-family: inherit;
     cursor: pointer;
