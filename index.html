@@ -823,17 +823,22 @@
             </div>
         </section>
     </main>
-
+    <!-- Rodape creditos dos dev -->
     <footer class="rodape">
     <p>© <span id="ano-atual">2026</span> Paróquia Nossa Senhora do Livramento</p>
 
-    <p class="dev">
-        Dev:
-        <a href="https://www.instagram.com/cauaznk7/?hl=pt-br" target="_blank" rel="noopener noreferrer">Cauã</a> ·
-        <a href="https://www.instagram.com/alien_okyak/?hl=pt-br" target="_blank" rel="noopener noreferrer">Kayko</a> ·
-        <a href="https://www.instagram.com/victorgabrieeel6543/?hl=pt-br" target="_blank" rel="noopener noreferrer">Victor</a> ·
-        <a href="https://www.instagram.com/yamzingx/?hl=pt-br" target="_blank" rel="noopener noreferrer">Yam</a>
-    </p>
+    <div class="dev">
+        <button class="dev-toggle" onclick="document.getElementById('lista-dev').classList.toggle('ativo')">
+            Dev:
+        </button>
+
+        <div class="dev-lista" id="lista-dev">
+            <a href="https://www.instagram.com/cauaznk7/?hl=pt-br" target="_blank" rel="noopener noreferrer">Cauã</a> ·
+            <a href="https://www.instagram.com/alien_okyak/?hl=pt-br" target="_blank" rel="noopener noreferrer">Kayko</a> ·
+            <a href="https://www.instagram.com/victorgabrieeel6543/?hl=pt-br" target="_blank" rel="noopener noreferrer">Victor</a> ·
+            <a href="https://www.instagram.com/yamzingx/?hl=pt-br" target="_blank" rel="noopener noreferrer">Yam</a>
+        </div>
+    </div>
 </footer>
     <!-- Lightbox Fullscreen com Pinch-to-Zoom -->
     <div class="lightbox-overlay" id="lightbox-overlay" aria-hidden="true" role="dialog" aria-label="Visualizar foto">
